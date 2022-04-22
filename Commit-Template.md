@@ -27,6 +27,9 @@ Welcome to the Capstone_Backend wiki!
 # ------------------
 ```
 
+
+## 이슈 템플릿
+
 - feat
 ```
 ## [feat] 기능 제목
@@ -34,7 +37,6 @@ Welcome to the Capstone_Backend wiki!
 ## 기능 내용
 ```
 
-## 이슈 템플릿
 - bug
 ```
 ## [bug] 버그 제목
