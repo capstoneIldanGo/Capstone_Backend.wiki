@@ -27,6 +27,13 @@ Welcome to the Capstone_Backend wiki!
 # ------------------
 ```
 
+- feat
+```
+## [feat] 기능 제목
+
+## 기능 내용
+```
+
 ## 이슈 템플릿
 - bug
 ```
@@ -41,12 +48,6 @@ Welcome to the Capstone_Backend wiki!
 ### 재현 방법
 
 ### 스크린샷
-```
-- feat
-```
-## [feat] 기능 제목
-
-## 기능 내용
 ```
 
 ## PR 템플릿
